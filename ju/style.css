@@ -1,0 +1,453 @@
+/* ================================= */
+/* CONFIGURAÇÕES GERAIS */
+/* ================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:linear-gradient(180deg,#ffe6ef,#fff8fb);
+
+    color:#444;
+
+    overflow-x:hidden;
+
+}
+
+
+/* ================================= */
+/* ANIMAÇÕES */
+/* ================================= */
+
+@keyframes bater{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+}
+
+@keyframes brilho{
+
+    0%,100%{
+        box-shadow:0 0 0 rgba(255,77,136,0);
+    }
+
+    50%{
+        box-shadow:0 0 22px rgba(255,77,136,.45);
+    }
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes flutuar{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+
+/* ================================= */
+/* CORAÇÕES DO FUNDO */
+/* ================================= */
+
+.fundo-coracoes{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    font-size:28px;
+
+    opacity:.06;
+
+    pointer-events:none;
+
+    user-select:none;
+
+    z-index:-1;
+
+}
+
+
+/* ================================= */
+/* TELA INICIAL */
+/* ================================= */
+
+.inicio{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:25px;
+
+}
+
+.caixa-inicio{
+
+    background:white;
+
+    width:100%;
+
+    max-width:560px;
+
+    padding:45px;
+
+    border-radius:35px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+    border:2px solid #ffd9e8;
+
+    animation:aparecer 1s;
+
+}
+
+.caixa-inicio h1{
+
+    font-size:75px;
+
+    animation:bater 1.6s infinite;
+
+}
+
+.caixa-inicio h2{
+
+    color:#ff4d88;
+
+    margin:20px 0;
+
+    font-size:30px;
+
+}
+
+.caixa-inicio p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    margin-bottom:35px;
+
+}
+
+
+/* ================================= */
+/* BOTÃO */
+/* ================================= */
+
+.botao{
+
+    display:inline-block;
+
+    background:#ff4d88;
+
+    color:white;
+
+    padding:16px 38px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    animation:brilho 2.5s infinite;
+
+}
+
+.botao:hover{
+
+    background:#ff2f73;
+
+    transform:scale(1.08);
+
+}
+
+
+/* ================================= */
+/* CONTAINER */
+/* ================================= */
+
+.container{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:30px 20px 60px;
+
+}
+
+
+/* ================================= */
+/* TÍTULO */
+/* ================================= */
+
+.container h1{
+
+    color:#ff4d88;
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+.subtitulo{
+
+    text-align:center;
+
+    color:#777;
+
+    font-size:18px;
+
+    margin-bottom:45px;
+
+}
+
+
+/* ================================= */
+/* CARTÕES */
+/* ================================= */
+
+.cartao{
+
+    background:white;
+
+    margin:30px 0;
+
+    padding:32px;
+
+    border-radius:30px;
+
+    border:2px solid #ffdbe9;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    animation:aparecer .9s;
+
+}
+
+.cartao:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.14);
+
+}
+
+.cartao h2{
+
+    color:#ff4d88;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    font-size:28px;
+
+}
+
+.cartao p{
+
+    font-size:18px;
+
+    line-height:2;
+
+    text-align:justify;
+
+}
+
+
+/* ================================= */
+/* LINHA */
+/* ================================= */
+
+.linha{
+
+    width:120px;
+
+    height:3px;
+
+    background:#ffc6dc;
+
+    margin:35px auto;
+
+    border-radius:50px;
+
+}
+
+
+/* ================================= */
+/* RODAPÉ */
+/* ================================= */
+
+footer{
+
+    text-align:center;
+
+    color:#ff4d88;
+
+    margin-top:60px;
+
+    padding:30px;
+
+    font-size:19px;
+
+    line-height:1.8;
+
+}
+
+
+/* ================================= */
+/* RESPONSIVO */
+/* ================================= */
+
+@media(max-width:700px){
+
+    .caixa-inicio{
+
+        padding:30px;
+
+    }
+
+    .caixa-inicio h1{
+
+        font-size:60px;
+
+    }
+
+    .caixa-inicio h2{
+
+        font-size:24px;
+
+    }
+
+    .container h1{
+
+        font-size:31px;
+
+    }
+
+    .subtitulo{
+
+        font-size:17px;
+
+    }
+
+    .cartao{
+
+        padding:22px;
+
+    }
+
+    .cartao h2{
+
+        font-size:22px;
+
+    }
+
+    .cartao p{
+
+        font-size:17px;
+
+        line-height:1.9;
+
+    }
+
+}
+
+/* ========================= */
+/* FINAL DA CARTA */
+/* ========================= */
+
+.final{
+
+    text-align:center;
+
+    padding:70px 20px 100px;
+
+    color:#ff4d88;
+
+}
+
+.final h2{
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+}
+
+.final p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
